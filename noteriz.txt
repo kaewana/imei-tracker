@@ -1,5 +1,4 @@
-https://github.com/CHEGEBB/IMEI-TRACKER
-
+https://github.com/kaewana/imei-tracker
 //=========STEP Installation==============
 create new folder project
 pip install -r requirements.txt
@@ -11,5 +10,4 @@ pip install requests
 
 
 Get IMEI handphone: 
-Ketik *#06# di menu 'Call/Panggilan'. 
-Atau membuka menu 'About Device' 
+dial *#06# to get imei' 
