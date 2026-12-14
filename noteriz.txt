@@ -3,7 +3,7 @@ https://github.com/kaewana/imei-tracker
 create new folder project
 pip install -r requirements.txt
 
-jika tidak bisa, manual install seperti ini:
+manual installation in termux terminal and kali:
 pip install tk
 pip install requests
 //=========\STEP Installation==============
